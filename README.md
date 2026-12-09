@@ -15,12 +15,6 @@
 
 </div>
 
-## Work samples
-
-- **AI engineering** — Retrieval-augmented generation and document processing with multiple model backends. [Advanced RAG System](https://github.com/syedhabibahmadg/Advanced-RAG-System-with-Multi-Model-Support)
-- **Python developer tools** — Compare local LLM benchmark captures or summarize JSON Lines logs from a shell pipeline. Both repositories include runnable examples and automated tests. [Local Inference Compare](https://github.com/syedhabibahmadg/local-inference-compare) · [JSONL Log Rollup](https://github.com/syedhabibahmadg/jsonl-log-rollup)
-- **Open-source contribution** — Submitted a fix for the Update window’s Back button in a Tkinter student management app and verified the callback with a regression check. [Upstream PR #338](https://github.com/Shahrayar123/Python-Projects/pull/338)
-
 ## ✦ About me
 
 I'm a Computer Science graduate from **University of Engineering and Technology (UET), Lahore**, currently pursuing an **MSc in Artificial Intelligence**. I build practical software at the intersection of **AI research, automation, and full-stack engineering** — from computer vision and NLP to intelligent document systems and scalable APIs.
@@ -42,6 +36,12 @@ I'm a Computer Science graduate from **University of Engineering and Technology 
 - Continuous learning and experimentation
 
 </td></tr></table>
+
+## Work samples
+
+- **AI engineering** — Retrieval-augmented generation and document processing with multiple model backends. [Advanced RAG System](https://github.com/syedhabibahmadg/Advanced-RAG-System-with-Multi-Model-Support)
+- **Python developer tools** — Compare local LLM benchmark captures or summarize JSON Lines logs from a shell pipeline. Both repositories include runnable examples and automated tests. [Local Inference Compare](https://github.com/syedhabibahmadg/local-inference-compare) · [JSONL Log Rollup](https://github.com/syedhabibahmadg/jsonl-log-rollup)
+- **Open-source contribution** — Submitted a fix for the Update window’s Back button in a Tkinter student management app and verified the callback with a regression check. [Upstream PR #338](https://github.com/Shahrayar123/Python-Projects/pull/338)
 
 ## ⚡ Technology toolkit
 
