@@ -39,6 +39,7 @@ I'm a Computer Science graduate from **University of Engineering and Technology 
 
 ## Work samples
 
+- **Data engineering** - Check CSV headers and row widths before importing a file. [CSV Preflight Kit](https://github.com/syedhabibahmadg/csv-preflight-kit) · [Live demo](https://syedhabibahmadg.github.io/csv-preflight-kit/)
 - **AI engineering** — Retrieval-augmented generation and document processing with multiple model backends. [Advanced RAG System](https://github.com/syedhabibahmadg/Advanced-RAG-System-with-Multi-Model-Support)
 - **Python developer tools** — Compare local LLM benchmark captures or summarize JSON Lines logs from a shell pipeline. Both repositories include runnable examples and automated tests. [Local Inference Compare](https://github.com/syedhabibahmadg/local-inference-compare) · [JSONL Log Rollup](https://github.com/syedhabibahmadg/jsonl-log-rollup)
 - **Open-source contribution** — Submitted a fix for the Update window’s Back button in a Tkinter student management app and verified the callback with a regression check. [Upstream PR #338](https://github.com/Shahrayar123/Python-Projects/pull/338)
